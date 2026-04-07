@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/front-vagharshak/static/css/main.b0a1ca4f.css",
+    "main.js": "/front-vagharshak/static/js/main.db203984.js",
+    "static/js/453.dc03adb9.chunk.js": "/front-vagharshak/static/js/453.dc03adb9.chunk.js",
+    "index.html": "/front-vagharshak/index.html",
+    "main.b0a1ca4f.css.map": "/front-vagharshak/static/css/main.b0a1ca4f.css.map",
+    "main.db203984.js.map": "/front-vagharshak/static/js/main.db203984.js.map",
+    "453.dc03adb9.chunk.js.map": "/front-vagharshak/static/js/453.dc03adb9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0a1ca4f.css",
+    "static/js/main.db203984.js"
+  ]
+}
